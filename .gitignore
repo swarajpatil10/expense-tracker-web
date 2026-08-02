@@ -1,3 +1,12 @@
 .venv/
+.venv-1/
+.venv-2/
+.venv-3/
 .env
 __pycache__/
+*.pyc
+*.pyo
+instance/
+.DS_Store
+Thumbs.db
+.vscode/
