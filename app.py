@@ -11,7 +11,7 @@ load_dotenv()
 import psycopg2
 
 app = Flask(__name__)
-app.config['SECRET_KEY'] = 'x7Kp9mQ2vL4nR8wZ1tY6bH3jF5cA0dE'
+app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY')
 
 bcrypt = Bcrypt(app)
 login_manager = LoginManager(app)
@@ -37,7 +37,7 @@ def get_connection():
         user="postgres",
         password=os.environ.get('DB_PASSWORD'),
         port=5432
-    )
+        )
 
 
 class User(UserMixin):
